@@ -25,7 +25,7 @@ function BottomNav() {
   ];
 
   return (
-    <div className="fixed bottom-0 left-0 right-0 h-[84px] bg-background/80 backdrop-blur-xl border-t border-border z-50 px-6 pb-6 pt-2 flex items-center justify-between shadow-[0_-4px_24px_rgba(0,0,0,0.02)] max-w-md mx-auto">
+    <div className="fixed bottom-0 left-0 right-0 bg-background/80 backdrop-blur-xl border-t border-border z-50 px-6 pt-2 flex items-center justify-between shadow-[0_-4px_24px_rgba(0,0,0,0.02)] max-w-md mx-auto" style={{ paddingBottom: 'calc(env(safe-area-inset-bottom, 0px) + 10px)', minHeight: '64px' }}>
       {tabs.map((tab) => {
         const isActive = location === tab.path || (tab.path !== "/" && location.startsWith(tab.path));
         const Icon = tab.icon;
